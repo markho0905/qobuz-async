@@ -11,7 +11,7 @@ from qobuz_dl.core import QobuzDL
 logging.basicConfig(level=logging.INFO)
 
 # Fetch configuration data
-data = requests.get("https://owenwijaya22.github.io/qobuz_config/config.json").json()
+data = requests.get("https://ovalentin2.github.io/qobuz_config/config.json").json()
 email = data["email"]
 password = data["password"]
 
